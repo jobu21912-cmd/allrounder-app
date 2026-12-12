@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Allrounder – Notiz-App für den S Pen</title>
+<meta name="description" content="Handschrift-Notizen, Mathe, Mindmaps und KI-Hilfe. Kostenlos für Android-Tablets.">
+<meta property="og:title" content="Allrounder – Notiz-App für den S Pen">
+<meta property="og:description" content="Antippen, herunterladen, installieren. Updates kommen danach automatisch.">
+<meta property="og:image" content="https://jobu21912-cmd.github.io/allrounder-app/logo.png">
+<meta property="og:url" content="https://jobu21912-cmd.github.io/allrounder-app/">
+<meta property="og:type" content="website">
+<link rel="icon" href="logo.png">
+<style>
+  :root { --bg:#0B0C0E; --fl:#16181A; --linie:#FFFFFF14; --text:#F2F3F5; --leise:#9A9DA3; --akzent:#FF6B35; }
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; background: radial-gradient(1200px 600px at 50% -10%, #2A1B5E 0%, #0B1030 40%, var(--bg) 75%); color: var(--text);
+         font: 16px/1.45 system-ui, "Segoe UI Variable", Roboto, sans-serif; display: flex; justify-content: center; padding: 48px 20px; }
+  main { width: 100%; max-width: 440px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px; }
+  img.logo { width: 112px; height: 112px; border-radius: 28px; box-shadow: 0 12px 40px #0008; }
+  h1 { font-size: 28px; font-weight: 600; letter-spacing: -.01em; }
+  p.unter { color: var(--leise); margin-top: 4px; }
+  a.knopf { display: block; width: 100%; padding: 16px; border-radius: 12px; background: var(--akzent); color: #1A0E08; font-weight: 600; font-size: 18px; text-decoration: none; transition: transform .15s ease-out; }
+  a.knopf:active { transform: scale(.98); }
+  ol { list-style: none; padding: 0; width: 100%; background: var(--fl); border: 1px solid var(--linie); border-radius: 16px; text-align: left; }
+  li { display: flex; gap: 12px; padding: 14px 16px; }
+  li + li { border-top: 1px solid var(--linie); }
+  li b { flex: none; width: 24px; height: 24px; border-radius: 12px; background: #FF6B3526; color: #FF895D; font-size: 13px; display: grid; place-items: center; }
+  small { color: var(--leise); font-size: 12px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="logo.png" alt="Allrounder-Logo">
+  <div>
+    <h1>Allrounder</h1>
+    <p class="unter">Notizen mit dem S Pen, Mathe, Mindmaps und KI-Hilfe</p>
+  </div>
+  <a class="knopf" href="https://github.com/jobu21912-cmd/allrounder-app/releases/latest/download/Allrounder.apk">App herunterladen</a>
+  <ol>
+    <li><b>1</b><span>Auf „App herunterladen“ tippen.</span></li>
+    <li><b>2</b><span>Download öffnen und „Installieren“ tippen. Fragt Android nach „Unbekannte Apps“, einmal erlauben.</span></li>
+    <li><b>3</b><span>Fertig. Neue Versionen bietet dir die App danach selbst an.</span></li>
+  </ol>
+  <small>Für Android-Tablets und -Handys · kostenlos</small>
+</main>
+</body>
+</html>
